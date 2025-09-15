@@ -1,0 +1,70 @@
+/* ====== START TEAM STYLE ====== */
+.our-team .team {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1rem;
+}
+
+.our-team .team-member:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.our-team .team .team-member {
+    background-color: var(--bg-color);
+    border-radius: var(--radius);
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: var(--transition);
+    overflow: hidden;
+}
+
+.our-team .team .team-member .image-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.our-team .team .team-member .image-container .social {
+    display: flex;
+    flex-direction: column;
+}
+
+.our-team .team .team-member .image-container .social i {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 2rem;
+    height: 2rem;
+    margin: 0.8rem 0;
+    background-color: var(--main-color);
+    color: #fff;
+    border-radius: 50%;
+    transition: var(--transition);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.our-team .team .team-member .image-container .social i:hover {
+    background-color: #000;
+    transform: scale(1.05);
+}
+
+.our-team .team img {
+    width: 80%;
+    aspect-ratio: 1/1;
+    border-radius: 0 0 var(--radius) 0;
+    filter: grayscale(100%);
+    object-fit: cover;
+    margin-bottom: 1rem;
+    transition: var(--transition);
+}
+
+.our-team .team .team-member:hover img {
+    filter: grayscale(0%);
+    transform: scale(1.05);
+}
+
+.our-team .team .team-member h3 {
+    color: var(--main-color);
+}
+
+/* ====== END TEAM STYLE ====== */

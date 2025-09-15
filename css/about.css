@@ -1,0 +1,105 @@
+/* START About-US STYLE*/
+.about-us {
+    text-align: center;
+}
+
+.about-us .container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.about-us .container h2 {
+    color: var(--main-color);
+}
+
+.about-us .container button {
+    background-color: var(--main-color);
+    color: #fff;
+    font-size: 18px;
+    padding: 10px 30px;
+    border-radius: var(--radius);
+    display: block;
+    margin: 0 auto;
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.about-us .container button::before,
+.about-us .container button::after {
+    content: "";
+    display: block;
+    position: absolute;
+    top: 0;
+    width: 0;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    transition: var(--transition);
+    z-index: -1;
+}
+
+.about-us .container button::before {
+    left: 0;
+}
+
+.about-us .container button::after {
+    right: 0;
+}
+
+.about-us .container button:hover::before,
+.about-us .container button:hover::after {
+    width: 50%;
+}
+
+.about-us .container figure {
+    overflow: hidden;
+}
+
+.about-us .container figure:hover img {
+    transform: scale(1.1);
+}
+
+.about-us .container figure img {
+    border-radius: var(--radius);
+    aspect-ratio: 3/2;
+    transition: var(--transition);
+}
+
+/* ====== About US on large screens ======*/
+@media (min-width: 768px) {
+    .about-us {
+        text-align: right;
+    }
+
+    .about-us .container {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 2rem;
+    }
+
+    .about-us .container>* {
+        width: 48%;
+    }
+
+    .about-us .container .about-info h2 {
+        text-align: right;
+    }
+
+    .about-us .container .about-info button {
+        margin: 0;
+    }
+
+    .about-us .container figure {
+        background-color: var(--main-color);
+        border-radius: var(--radius);
+    }
+
+    .about-us .container figure img {
+        transform: translate(-10px, -10px);
+    }
+}
+
+/* END About-US STYLE*/

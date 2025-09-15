@@ -1,0 +1,70 @@
+/* START PORTFOLIO STYLE*/
+.portfolio {
+    background-color: var(--bg-color);
+}
+
+.portfolio .portfolio-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.portfolio .portfolio-container .box {
+    border: 1px solid #ddd;
+    border-radius: var(--radius);
+    overflow: hidden;
+    position: relative;
+}
+
+.portfolio .portfolio-container .box img {
+    aspect-ratio: 3/2;
+}
+
+.portfolio .portfolio-container .box figcaption {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 1rem 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 0%;
+    visibility: hidden;
+    opacity: 0;
+    transition: var(--transition);
+    color: #fff;
+}
+
+.portfolio .portfolio-container .box:hover figcaption {
+    visibility: visible;
+    height: 100%;
+    opacity: 1;
+}
+
+.portfolio .portfolio-container .box figcaption h3 {
+    color: var(--main-color);
+}
+
+.portfolio .portfolio-container .box figcaption p {
+    line-height: 1.3;
+}
+
+.portfolio .portfolio-container .box figcaption a {
+    display: block;
+    padding: 7px 40px;
+    background-color: var(--main-color);
+    color: #fff;
+    border-radius: var(--radius);
+    transition: var(--transition);
+}
+
+.portfolio .portfolio-container .box figcaption a:hover {
+    background-color: #000;
+    transform: scale(1.05);
+}
+
+/* END PORTFOLIO STYLE*/

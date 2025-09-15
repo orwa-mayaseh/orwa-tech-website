@@ -1,0 +1,184 @@
+/* ====== Header Section: START ====== */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    background-color: var(--bg-color);
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .container img {
+    width: 60px;
+}
+
+header .container .navbar {
+    position: absolute;
+    top: 55px;
+    right: 0;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    width: 100%;
+    height: 100vh;
+    transition: 0.5s;
+    transform: translateX(100%);
+}
+
+header .container .navbar.navIsOpen {
+    transform: translateX(0);
+}
+
+header .container .navbar ul {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+header .container .navbar ul li a {
+    display: block;
+    margin: 2rem 2rem 0 2rem;
+    border-bottom: 1px solid #ddd;
+    transition: var(--transition);
+}
+
+header .container .navbar ul li a:hover {
+    color: var(--main-color);
+    padding-right: 0.4rem;
+}
+
+header .container .header-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+
+}
+
+/* Search Form */
+header .header-actions .search-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #eee;
+    border-radius: var(--radius);
+    background-color: #fff;
+    overflow: hidden;
+}
+
+header .header-actions .search-form input {
+    order: 2;
+    border: none;
+    outline: none;
+    padding: 0.4rem;
+    caret-color: var(--main-color);
+    max-width: 120px;
+}
+
+header .header-actions .search-form input::placeholder {
+    color: #aaa;
+    font-size: 0.9rem;
+}
+
+header .header-actions .search-form button>i {
+    cursor: pointer;
+    color: var(--main-color);
+    background-color: transparent;
+    font-size: 1rem;
+}
+
+header .header-actions .btn {
+    background-color: var(--main-color);
+    color: #fff;
+    padding: 0.2rem;
+    border-radius: var(--radius);
+    cursor: pointer;
+    position: relative;
+}
+
+header .header-actions .btn:hover {
+    transform: scale(1.05);
+}
+
+header .header-actions .btn span.tooltip-text {
+    position: absolute;
+    z-index: 5;
+    top: 50%;
+    transform: translateY(-50%);
+    right: -275%;
+    background-color: var(--secondary-color);
+    color: #fff;
+    font-size: 0.8rem;
+    width: 5rem;
+    padding: 0.3rem;
+    border-radius: var(--radius);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+header .header-actions .btn:hover .tooltip-text {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(-50%) translateX(0);
+}
+
+/* Header on large screens */
+
+@media (min-width: 769px) {
+    header .container img {
+        width: 120px;
+    }
+
+    header .container .navbar {
+        position: static;
+        transform: translateX(0);
+        height: auto;
+    }
+
+    header .container .navbar ul {
+        flex-direction: row;
+        height: auto;
+
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    header .container .navbar ul li a {
+        margin: 0;
+        border-bottom: none;
+        display: block;
+        padding: 0.5rem 1rem !important;
+        border-radius: var(--radius);
+        transition: var(--transition);
+    }
+
+    header .container .navbar ul li a:hover {
+        background-color: var(--main-color);
+        padding: 0;
+        color: #fff;
+    }
+
+    header .header-actions .btn {
+        padding: 0.3rem;
+        font-size: 1rem;
+    }
+
+    header .header-actions .openMenu {
+        display: none;
+    }
+}
+
+@media (min-width: 992px) {
+    header .header-actions .search-form input {
+        max-width: 200px;
+        padding: 0.8rem;
+    }
+}
+
+
+
+/* ====== Header Section: END ====== */

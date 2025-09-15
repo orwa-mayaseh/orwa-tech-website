@@ -1,0 +1,77 @@
+/* ====== SKILLS STYLE ====== */
+.skills {
+    background-color: var(--bg-color);
+    direction: ltr;
+}
+
+.skills .skills-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.skills-list .skill {
+    margin-bottom: 1.5rem;
+}
+
+.skills-list .skill h3 {
+    font-size: 1.2rem;
+    color: var(--main-color);
+    margin-bottom: 0.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.skills-list .skill h3>span {
+    font-size: 1rem;
+    color: var(--secondary-color);
+}
+
+/* Progress Bar */
+.skills-list .skill .progress-bar {
+    width: 100%;
+    height: 20px;
+    background-color: #ddd;
+    border-radius: var(--radius);
+    overflow: hidden;
+    position: relative;
+}
+
+.skills-list .skill .progress-bar>span {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 0;
+    background: linear-gradient(90deg, var(--main-color), var(--secondary-color));
+    transition: width 2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.skills figure img {
+    max-width: 100%;
+    aspect-ratio: 4/3;
+}
+
+/* ====== Skills on larger screens ======*/
+@media (min-width: 768px) {
+    .skills .container .skills-wrapper {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .skills .container .skills-wrapper>* {
+        width: 48%;
+    }
+
+    .skills-slider .btn {
+        display: none;
+    }
+
+    .skills-slider:hover .btn {
+        display: block;
+    }
+}
+
+/* ====== END SKILLS STYLE ====== */

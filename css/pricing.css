@@ -1,0 +1,150 @@
+/* ====== Pricing Section: START  ====== */
+.pricing {
+    background-color: var(--bg-color);
+}
+
+
+.pricing .pricing-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.pricing .pricing-card {
+    background-color: #fff;
+    border-radius: var(--radius);
+    padding: 1rem;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: var(--transition);
+}
+
+.pricing .pricing-card:last-of-type:before {
+    content: "الباقة الأفضل";
+    position: absolute;
+    background-color: #0056b3;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 40px;
+    transform: rotate(-45deg);
+    left: -68px;
+    top: 18px;
+}
+
+.pricing .pricing-card:hover {
+    transform: translateY(-10px);
+}
+
+.pricing .pricing-card h3 {
+    color: var(--main-color);
+    font-size: 1.2rem;
+    margin-top: 0.7rem;
+}
+
+.pricing .pricing-card p {
+    font-size: 0.9rem;
+    min-height: 70px;
+    margin-bottom: 1rem;
+}
+
+.pricing .pricing-card .price {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    border: 4px solid #ddd;
+    width: clamp(6rem, 20vw, 8rem);
+    height: clamp(6rem, 20vw, 8rem);
+    margin: 0 auto;
+}
+
+.pricing-card .price:hover {
+    animation: spin 2s ease-in-out;
+}
+
+.pricing .pricing-card .price span:first-child {
+    color: var(--main-color);
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+.pricing .pricing-card .price span:last-child {
+    font-size: 1.3rem;
+    color: var(--text-color);
+}
+
+
+.pricing .pricing-card ul {
+    text-align: right;
+}
+
+.pricing .pricing-card ul>li {
+    padding: 1rem;
+    height: 4.5rem;
+    position: relative;
+}
+
+.pricing .pricing-card ul>li::before {
+    content: "\f0d9";
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    color: var(--main-color);
+    position: absolute;
+    right: -2px;
+    top: 50%;
+    transform: translateY(-70%);
+}
+
+.pricing .pricing-card ul>li:not(:last-child) {
+    border-bottom: 1px solid #ddd;
+}
+
+.pricing .pricing-card ul>li:hover {
+    background-color: var(--bg-color);
+}
+
+.pricing .pricing-card .btn {
+    padding: 10px 20px;
+    width: 80%;
+    color: #fff;
+    font-size: 1rem;
+    border-radius: var(--radius);
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.pricing .pricing-card .btn.basic {
+    background: linear-gradient(45deg, #3B82F6, #2563EB);
+}
+
+.pricing .pricing-card .btn.advanced {
+    background: linear-gradient(45deg, #8B5CF6, #7C3AED);
+}
+
+.pricing .pricing-card .btn.premium {
+    background: linear-gradient(45deg, #F59E0B, #D97706);
+
+}
+
+.pricing .pricing-card .btn.professional {
+    background: linear-gradient(45deg, #10B981, #059669);
+}
+
+.pricing-card .btn:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+}
+
+.pricing .btn:focus {
+    outline: 3px solid var(--main-color);
+    outline-offset: 3px;
+}
+
+/* ====== Pricing Section: END  ====== */
